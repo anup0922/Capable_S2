@@ -1,0 +1,4 @@
+.env
+test_env/
+.gradio/
+certificate.pem
